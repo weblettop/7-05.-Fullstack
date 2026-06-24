@@ -1,0 +1,19 @@
+.phone-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.phone-list__msg {
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+  padding: 48px 0;
+}
+
+.phone-list__msg--error {
+  color: #ef4444;
+}

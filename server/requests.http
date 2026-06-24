@@ -1,0 +1,80 @@
+### Get all phones
+GET http://localhost:5000/api/phones
+
+###
+
+### Get phone by id
+GET http://localhost:5000/api/phones/1
+
+###
+
+### Create phone
+POST http://localhost:5000/api/phones
+Content-Type: application/json
+
+{
+  "model": "iPhone 15 Pro",
+  "brand": "Apple",
+  "manufactureYear": 2024,
+  "ramSize": 8,
+  "processor": "Apple A17 Pro",
+  "screenSize": 6.1,
+  "hasNfc": true,
+  "color": "black"
+}
+
+###
+
+### Update phone by id
+PATCH http://localhost:5000/api/phones/1
+Content-Type: application/json
+
+{
+  "color": "white",
+  "ramSize": 16
+}
+
+###
+
+### Delete phone by id
+DELETE http://localhost:5000/api/phones/1
+
+###
+
+### Get preorders by phone id
+GET http://localhost:5000/api/phones/1/preorders
+
+###
+
+### Get all preorders (with phone info)
+GET http://localhost:5000/api/preorders
+
+###
+
+### Create preorder
+POST http://localhost:5000/api/preorders
+Content-Type: application/json
+
+{
+  "phoneId": 1,
+  "orderDate": "2025-06-22",
+  "status": "pending",
+  "quantity": 2,
+  "customerPhone": "+380501234567"
+}
+
+###
+
+### Update preorder
+PATCH http://localhost:5000/api/preorders/1
+Content-Type: application/json
+
+{
+  "status": "confirmed",
+  "quantity": 3
+}
+
+###
+
+### Delete preorder
+DELETE http://localhost:5000/api/preorders/1

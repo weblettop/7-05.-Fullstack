@@ -1,0 +1,127 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--clr-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: var(--clr-surface-raised);
+  border: 1px solid var(--clr-border);
+  border-radius: 12px;
+  padding: 24px;
+  width: 520px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+}
+
+.modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.modal__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--clr-text-primary);
+}
+
+.modal__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--clr-text-muted);
+  padding: 4px 8px;
+  border-radius: 4px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s;
+}
+
+.modal__close:hover {
+  color: var(--clr-text-secondary);
+}
+
+.phone-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.phone-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.phone-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.phone-form__field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--clr-text-muted);
+}
+
+.phone-form__field input:not([type='checkbox']),
+.phone-form__field select {
+  padding: 9px 12px;
+  border: 1px solid var(--clr-border-input);
+  border-radius: 7px;
+  font-size: 14px;
+  color: var(--clr-text-primary);
+  outline: none;
+  transition: border-color 0.15s;
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--clr-input-bg);
+}
+
+.phone-form__field input:not([type='checkbox']):focus,
+.phone-form__field select:focus {
+  border-color: var(--clr-accent);
+}
+
+.phone-form__field--check label {
+  flex-direction: row;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--clr-text-secondary);
+}
+
+.phone-form__field--check input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--clr-accent);
+}
+
+.phone-form__error {
+  margin: 0;
+  font-size: 12px;
+  color: var(--clr-error);
+}
+
+.phone-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 4px;
+}

@@ -1,0 +1,244 @@
+.detail {
+  padding: 24px 32px;
+  max-width: 820px;
+}
+
+.detail__loading {
+  padding: 48px;
+  text-align: center;
+  color: var(--clr-text-muted);
+}
+
+.detail__back {
+  display: inline-block;
+  color: var(--clr-accent);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.detail__back:hover {
+  text-decoration: underline;
+}
+
+.detail__card {
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.detail__name {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--clr-text-primary);
+}
+
+.detail__specs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.detail__spec {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.detail__spec dt {
+  font-size: 11px;
+  color: var(--clr-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail__spec dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--clr-text-primary);
+}
+
+.detail__preorders {
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: 10px;
+  padding: 20px 24px;
+}
+
+.detail__preorders-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.detail__preorders-head h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--clr-text-primary);
+}
+
+.detail__form-wrap {
+  background: var(--clr-input-bg);
+  border: 1px solid var(--clr-border);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.detail__empty {
+  text-align: center;
+  color: var(--clr-text-muted);
+  font-size: 14px;
+  padding: 24px 0;
+}
+
+.detail__table-wrap {
+  overflow-x: auto;
+}
+
+.detail__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.detail__table th {
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--clr-text-muted);
+  border-bottom: 1px solid var(--clr-border);
+}
+
+.detail__table td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--clr-border);
+  color: var(--clr-text-secondary);
+}
+
+.detail__table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.status {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.status--pending {
+  background: var(--clr-warning-bg);
+  color: var(--clr-warning);
+}
+
+.status--confirmed {
+  background: var(--clr-blue-bg);
+  color: var(--clr-blue);
+}
+
+.status--done {
+  background: var(--clr-success-bg);
+  color: var(--clr-success);
+}
+
+.detail__row-actions {
+  display: flex;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+.icon-btn {
+  padding: 4px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  transition: opacity 0.15s;
+  line-height: 1;
+}
+
+.icon-btn:hover {
+  opacity: 0.75;
+}
+
+.icon-btn--edit {
+  background: var(--clr-blue-bg);
+  color: var(--clr-blue);
+}
+
+.icon-btn--delete {
+  background: var(--clr-error-bg);
+  color: var(--clr-error);
+}
+
+.preorder-form__fields {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.preorder-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 130px;
+}
+
+.preorder-form__field--sm {
+  max-width: 90px;
+}
+
+.preorder-form__field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--clr-text-secondary);
+}
+
+.preorder-form__field input,
+.preorder-form__field select {
+  padding: 8px 10px;
+  border: 1px solid var(--clr-border-input);
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--clr-text-primary);
+  background: var(--clr-input-bg);
+  outline: none;
+  transition: border-color 0.15s;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.preorder-form__field input:focus,
+.preorder-form__field select:focus {
+  border-color: var(--clr-accent);
+}
+
+.preorder-form__error {
+  margin: 0;
+  font-size: 11px;
+  color: var(--clr-error);
+}
+
+.preorder-form__btns {
+  display: flex;
+  gap: 8px;
+  align-self: flex-end;
+  padding-bottom: 1px;
+}
